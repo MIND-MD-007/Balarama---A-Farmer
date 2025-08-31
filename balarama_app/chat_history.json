@@ -1,0 +1,52 @@
+[
+  {
+    "role": "user",
+    "content": "hi",
+    "timestamp": "2025-09-01T00:45:17.968656"
+  },
+  {
+    "role": "assistant",
+    "content": "⚠️ Request Error: 400 Client Error: Bad Request for url: http://localhost:11434/api/generate",
+    "timestamp": "2025-09-01T00:45:20.059652"
+  },
+  {
+    "role": "user",
+    "content": "hi",
+    "timestamp": "2025-09-01T00:46:34.823815"
+  },
+  {
+    "role": "assistant",
+    "content": "⚠️ Request Error: 404 Client Error: Not Found for url: http://localhost:11434/api/generate",
+    "timestamp": "2025-09-01T00:46:36.883724"
+  },
+  {
+    "role": "user",
+    "content": "hi",
+    "timestamp": "2025-09-01T00:46:38.591723"
+  },
+  {
+    "role": "assistant",
+    "content": "⚠️ Request Error: 404 Client Error: Not Found for url: http://localhost:11434/api/generate",
+    "timestamp": "2025-09-01T00:46:40.660672"
+  },
+  {
+    "role": "user",
+    "content": "hi",
+    "timestamp": "2025-09-01T00:48:53.039336"
+  },
+  {
+    "role": "assistant",
+    "content": "⚠️ Request Error: 404 Client Error: Not Found for url: http://localhost:11434/api/chat",
+    "timestamp": "2025-09-01T00:48:55.092954"
+  },
+  {
+    "role": "user",
+    "content": "hi",
+    "timestamp": "2025-09-01T00:51:35.148556"
+  },
+  {
+    "role": "assistant",
+    "content": "Namaste! It's good to see you, my friend. How can I help you with your farming concerns today? Are you facing any issues with your crops or perhaps looking for some advice on how to improve your yields?",
+    "timestamp": "2025-09-01T00:52:12.653965"
+  }
+]
